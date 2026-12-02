@@ -30,7 +30,6 @@ class MyApp extends StatelessWidget {
         ),
         body: Center(
           child: Container(
-            //   padding: const EdgeInsets.all(0),
             color: Colors.black,
             width: 200,
             height: 150,
