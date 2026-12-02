@@ -16,7 +16,6 @@ class MyApp extends StatelessWidget {
         appBar: AppBar(
           leading: const Icon(Icons.menu),
           title: Row(
-            //mainAxisAlignment: MainAxisAlignment.center,
             children: const [
               Image(
                 image: AssetImage('New folder/images.png'),
